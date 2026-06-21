@@ -1,0 +1,14 @@
+{
+  "name": "oh-my-claude-stuck-marketplace",
+  "owner": {
+    "name": "jonghoonpark",
+    "email": "dev@jonghoonpark.com"
+  },
+  "plugins": [
+    {
+      "name": "oh-my-claude-stuck",
+      "source": "./",
+      "description": "Claude Code가 권한 승인이나 입력 선택을 기다리며 멈춰있을 때 macOS 알림을 보냅니다."
+    }
+  ]
+}

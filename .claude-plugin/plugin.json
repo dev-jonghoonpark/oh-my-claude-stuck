@@ -1,0 +1,12 @@
+{
+  "name": "oh-my-claude-stuck",
+  "displayName": "Oh My Claude Stuck",
+  "version": "1.0.0",
+  "description": "Claude Code가 권한 승인이나 입력 선택을 기다리며 멈춰있을 때 macOS 알림을 보냅니다.",
+  "author": {
+    "name": "jonghoonpark",
+    "email": "dev@jonghoonpark.com"
+  },
+  "license": "MIT",
+  "keywords": ["notification", "macos", "stuck", "permission", "idle"]
+}
