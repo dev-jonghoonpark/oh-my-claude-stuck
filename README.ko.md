@@ -80,6 +80,6 @@ oh-my-claude-stuck/
 
 ## 후원
 
-이 플러그인이 멈춰 있는 터미널 앞에서 시간 낭비하는 걸 막아줬다면, 커피 한 잔 사주세요 ☕
+이 플러그인이 멈춰 있는 터미널 앞에서 시간 낭비하는 걸 막아줬다면, 스폰서가 되어주세요 ☕
 
-<a href="https://buymeacoffee.com/jonghoonpark" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" height="48"></a>
+<a href="https://github.com/sponsors/dev-jonghoonpark"><img src="https://raw.githubusercontent.com/dev-jonghoonpark/github-style-button-image-generator/refs/heads/main/example/sponsor-button.png" alt="Sponsor" height="32"></a>

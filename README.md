@@ -80,6 +80,6 @@ oh-my-claude-stuck/
 
 ## Support
 
-If this plugin saved you from staring at a stuck terminal, you can buy me a coffee ☕
+If this plugin saved you from staring at a stuck terminal, consider sponsoring ☕
 
-<a href="https://buymeacoffee.com/jonghoonpark" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" height="48"></a>
+<a href="https://github.com/sponsors/dev-jonghoonpark"><img src="https://raw.githubusercontent.com/dev-jonghoonpark/github-style-button-image-generator/refs/heads/main/example/sponsor-button.png" alt="Sponsor" height="32"></a>
